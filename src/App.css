@@ -1,0 +1,26 @@
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.ant-layout-header {
+  background-color: #001529 !important; /* Ant Design 默认头部颜色 */
+}
+
+.ant-layout-footer {
+  text-align: center;
+  color: #888;
+  padding: 10px 0;
+}
+
+.ant-layout-content {
+  flex: 1;
+}
+
+/* 确保canvas容器有最小高度 */
+.canvas-container {
+    border: 1px solid #ccc;
+    margin-top: 20px;
+    background-color: #f0f0f0;
+}
